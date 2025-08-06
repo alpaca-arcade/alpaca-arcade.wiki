@@ -1,1 +1,1 @@
-Welcome to the bootdotdev_hackathon_2025 wiki!
+Welcome to the Alpaca Arcade wiki!
